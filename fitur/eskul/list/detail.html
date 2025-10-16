@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Ekstrakurikuler - SMAQ IP2</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #dc2626;
+            --secondary: #991b1b;
+            --accent: #f59e0b;
+            --tech: #2563eb;
+            --creative: #7c3aed;
+            --sport: #16a34a;
+            --light: #fef7ed;
+            --dark: #1e293b;
+            --text: #334155;
+            --shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Section */
+        .eskul-header {
+            text-align: center;
+            padding: 80px 0 40px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+        }
+
+        .eskul-header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .eskul-header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Navigation */
+        .eskul-nav {
+            background: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow);
+        }
+
+        .eskul-nav-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nav-btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 25px;
+            background: white;
+            color: var(--text);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Main Content */
+        .eskul-details {
+            padding: 60px 0;
+        }
+
+        .eskul-section {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .eskul-section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .eskul-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+
+        .eskul-hero {
+            height: 300px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            position: relative;
+        }
+
+        .eskul-hero.robotic { background: linear-gradient(135deg, var(--tech), #1e40af); }
+        .eskul-hero.multimedia { background: linear-gradient(135deg, var(--creative), #6d28d9); }
+        .eskul-hero.basket { background: linear-gradient(135deg, var(--sport), #15803d); }
+        .eskul-hero.futsal { background: linear-gradient(135deg, #dc2626, #b91c1c); }
+        .eskul-hero.pramuka { background: linear-gradient(135deg, var(--accent), #d97706); }
+
+        .hero-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-content {
+            text-align: center;
+            z-index: 2;
+        }
+
+        .eskul-content {
+            padding: 40px;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .info-section h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        .info-list {
+            list-style: none;
+        }
+
+        .info-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-list li i {
+            color: var(--accent);
+            width: 20px;
+        }
+
+        .gallery-section h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .gallery-item {
+            height: 150px;
+            background: #f8fafc;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-light);
+            font-size: 3rem;
+            transition: var(--transition);
+            border: 2px dashed #cbd5e1;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            border-color: var(--accent);
+        }
+
+        .schedule {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        .schedule h3 {
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .schedule-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 15px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .schedule-item:last-child {
+            border-bottom: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .eskul-header h1 {
+                font-size: 2rem;
+            }
+            
+            .nav-btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .eskul-nav-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .nav-btn {
+                width: 200px;
+            }
+            
+            .eskul-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <section class="eskul-header">
+        <div class="container">
+            <h1>Ekstrakurikuler SMAQ IP2</h1>
+            <p>Wadah Pengembangan Bakat dan Minat Santri</p>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <nav class="eskul-nav">
+        <div class="container eskul-nav-container">
+            <button class="nav-btn active" data-target="robotic">
+                <i class="fas fa-robot"></i> Robotic
+            </button>
+            <button class="nav-btn" data-target="multimedia">
+                <i class="fas fa-film"></i> Multimedia
+            </button>
+            <button class="nav-btn" data-target="basket">
+                <i class="fas fa-basketball-ball"></i> Basket
+            </button>
+            <button class="nav-btn" data-target="futsal">
+                <i class="fas fa-futbol"></i> Futsal
+            </button>
+            <button class="nav-btn" data-target="pramuka">
+                <i class="fas fa-campground"></i> Pramuka
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="eskul-details">
+        <div class="container">
+            <!-- Robotic Section -->
+            <section id="robotic" class="eskul-section active">
+                <div class="eskul-card">
+                    <div class="eskul-hero robotic">
+                        <div class="hero-content">
+                            <i class="fas fa-robot hero-icon"></i>
+                            <h2>Robotic Club</h2>
+                            <p>Masa Depan Teknologi Dimulai Dari Sini</p>
+                        </div>
+                    </div>
+                    <div class="eskul-content">
+                        <div class="content-grid">
+                            <div class="info-section">
+                                <h3>Tentang Eskul</h3>
+                                <p>Robotic Club adalah wadah bagi santri yang tertarik dengan teknologi robotika dan programming. Kami mengajarkan dasar-dasar elektronika, programming, dan mekanika untuk menciptakan robot yang inovatif.</p>
+                                
+                                <h3>Keunggulan</h3>
+                                <ul class="info-list">
+                                    <li><i class="fas fa-check"></i> Pembelajaran programming dasar</li>
+                                    <li><i class="fas fa-check"></i> Workshop elektronika praktis</li>
+                                    <li><i class="fas fa-check"></i> Kompetisi robotika nasional</li>
+                                    <li><i class="fas fa-check"></i> Pengenalan Artificial Intelligence</li>
+                                    <li><i class="fas fa-check"></i> Project-based learning</li>
+                                </ul>
+                            </div>
+                            <div class="gallery-section">
+                                <h3>Galeri Kegiatan</h3>
+                                <div class="gallery-grid">
+                                    <div class="gallery-item">
+                                        <i class="fas fa-robot"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-microchip"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-laptop-code"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="schedule">
+                            <h3>Jadwal Kegiatan</h3>
+                            <div class="schedule-item">
+                                <span>Senin</span>
+                                <span>15:00 - 17:00 WIB</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Kamis</span>
+                                <span>15:00 - 17:00 WIB</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Pembina</span>
+                                <span>Ust. Ahmad Fauzi, S.T.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Multimedia Section -->
+            <section id="multimedia" class="eskul-section">
+                <div class="eskul-card">
+                    <div class="eskul-hero multimedia">
+                        <div class="hero-content">
+                            <i class="fas fa-film hero-icon"></i>
+                            <h2>Multimedia</h2>
+                            <p>Kreativitas Tanpa Batas</p>
+                        </div>
+                    </div>
+                    <div class="eskul-content">
+                        <div class="content-grid">
+                            <div class="info-section">
+                                <h3>Tentang Eskul</h3>
+                                <p>Eskul Multimedia mengajarkan berbagai skill digital kreatif seperti editing video, fotografi, desain grafis, dan content creation. Perfect untuk santri yang ingin mengembangkan bakat di dunia kreatif digital.</p>
+                                
+                                <h3>Keunggulan</h3>
+                                <ul class="info-list">
+                                    <li><i class="fas fa-check"></i> Editing video profesional</li>
+                                    <li><i class="fas fa-check"></i> Fotografi dan lighting</li>
+                                    <li><i class="fas fa-check"></i> Desain grafis modern</li>
+                                    <li><i class="fas fa-check"></i> Content creation</li>
+                                    <li><i class="fas fa-check"></i> Portfolio building</li>
+                                </ul>
+                            </div>
+                            <div class="gallery-section">
+                                <h3>Galeri Kegiatan</h3>
+                                <div class="gallery-grid">
+                                    <div class="gallery-item">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-video"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-paint-brush"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-photo-video"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="schedule">
+                            <h3>Jadwal Kegiatan</h3>
+                            <div class="schedule-item">
+                                <span>Selasa</span>
+                                <span>15:00 - 17:00 WIB</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Jumat</span>
+                                <span>15:00 - 17:00 WIB</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Pembina</span>
+                                <span>Ustzh. Sarah Amelia, S.Ds.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Basket Section -->
+            <section id="basket" class="eskul-section">
+                <div class="eskul-card">
+                    <div class="eskul-hero basket">
+                        <div class="hero-content">
+                            <i class="fas fa-basketball-ball hero-icon"></i>
+                            <h2>Basket</h2>
+                            <p>Teamwork Makes The Dream Work</p>
+                        </div>
+                    </div>
+                    <div class="eskul-content">
+                        <div class="content-grid">
+                            <div class="info-section">
+                                <h3>Tentang Eskul</h3>
+                                <p>Tim Basket SMAQ IP2 telah banyak menorehkan prestasi di berbagai kompetisi. Kami melatih teknik dasar hingga strategi permainan dengan pelatih berpengalaman.</p>
+                                
+                                <h3>Keunggulan</h3>
+                                <ul class="info-list">
+                                    <li><i class="fas fa-check"></i> Pelatih profesional</li>
+                                    <li><i class="fas fa-check"></i> Teknik fundamental</li>
+                                    <li><i class="fas fa-check"></i> Strategi permainan</li>
+                                    <li><i class="fas fa-check"></i> Turnamen rutin</li>
+                                    <li><i class="fas fa-check"></i> Pembinaan karakter</li>
+                                </ul>
+                            </div>
+                            <div class="gallery-section">
+                                <h3>Galeri Kegiatan</h3>
+                                <div class="gallery-grid">
+                                    <div class="gallery-item">
+                                        <i class="fas fa-basketball-ball"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-trophy"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-medal"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="schedule">
+                            <h3>Jadwal Kegiatan</h3>
+                            <div class="schedule-item">
+                                <span>Rabu</span>
+                                <span>15:00 - 17:30 WIB</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Sabtu</span>
+                                <span>08:00 - 10:00 WIB</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Pelatih</span>
+                                <span>Coach Rizki Maulana</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Futsal Section -->
+            <section id="futsal" class="eskul-section">
+                <div class="eskul-card">
+                    <div class="eskul-hero futsal">
+                        <div class="hero-content">
+                            <i class="fas fa-futbol hero-icon"></i>
+                            <h2>Futsal</h2>
+                            <p>Speed, Skill, and Strategy</p>
+                        </div>
+                    </div>
+                    <div class="eskul-content">
+                        <div class="content-grid">
+                            <div class="info-section">
+                                <h3>Tentang Eskul</h3>
+                                <p>Futsal adalah olahraga yang mengutamakan kecepatan, teknik, dan kerjasama tim. Eskul futsal kami fokus pada pengembangan skill individu dan taktik permainan.</p>
+                                
+                                <h3>Keunggulan</h3>
+                                <ul class="info-list">
+                                    <li><i class="fas fa-check"></i> Teknik dasar futsal</li>
+                                    <li><i class="fas fa-check"></i> Strategi permainan</li>
+                                    <li><i class="fas fa-check"></i> Fisik dan endurance</li>
+                                    <li><i class="fas fa-check"></i> Turnamen antar kelas</li>
+                                    <li><i class="fas fa-check"></i> Team building</li>
+                                </ul>
+                            </div>
+                            <div class="gallery-section">
+                                <h3>Galeri Kegiatan</h3>
+                                <div class="gallery-grid">
+                                    <div class="gallery-item">
+                                        <i class="fas fa-futbol"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-running"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-tshirt"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="schedule">
+                            <h3>Jadwal Kegiatan</h3>
+                            <div class="schedule-item">
+                                <span>Kamis</span>
+                                <span>15:00 - 17:30 WIB</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Minggu</span>
+                                <span>07:00 - 09:00 WIB</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Pelatih</span>
+                                <span>Coach Andi Pratama</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pramuka Section -->
+            <section id="pramuka" class="eskul-section">
+                <div class="eskul-card">
+                    <div class="eskul-hero pramuka">
+                        <div class="hero-content">
+                            <i class="fas fa-campground hero-icon"></i>
+                            <h2>Pramuka</h2>
+                            <p>Berkarya, Berbakti, dan Berprestasi</p>
+                        </div>
+                    </div>
+                    <div class="eskul-content">
+                        <div class="content-grid">
+                            <div class="info-section">
+                                <h3>Tentang Eskul</h3>
+                                <p>Gerakan Pramuka SMAQ IP2 membentuk santri menjadi pribadi yang mandiri, disiplin, dan bertanggung jawab melalui berbagai kegiatan kepramukaan yang menarik dan mendidik.</p>
+                                
+                                <h3>Keunggulan</h3>
+                                <ul class="info-list">
+                                    <li><i class="fas fa-check"></i> Kepemimpinan</li>
+                                    <li><i class="fas fa-check"></i> Survival skill</li>
+                                    <li><i class="fas fa-check"></i> Pionering</li>
+                                    <li><i class="fas fa-check"></i> Kemah bakti</li>
+                                    <li><i class="fas fa-check"></i> Character building</li>
+                                </ul>
+                            </div>
+                            <div class="gallery-section">
+                                <h3>Galeri Kegiatan</h3>
+                                <div class="gallery-grid">
+                                    <div class="gallery-item">
+                                        <i class="fas fa-hiking"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-campground"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-fire"></i>
+                                    </div>
+                                    <div class="gallery-item">
+                                        <i class="fas fa-compass"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="schedule">
+                            <h3>Jadwal Kegiatan</h3>
+                            <div class="schedule-item">
+                                <span>Jumat</span>
+                                <span>15:00 - 17:00 WIB</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Sabtu (2x sebulan)</span>
+                                <span>Full Day Activity</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span>Pembina</span>
+                                <span>Ust. Bambang Sutrisno, S.Pd.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        // Navigation functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const navButtons = document.querySelectorAll('.nav-btn');
+            const eskulSections = document.querySelectorAll('.eskul-section');
+
+            navButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const target = this.getAttribute('data-target');
+                    
+                    // Update active nav button
+                    navButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Show target section
+                    eskulSections.forEach(section => {
+                        section.classList.remove('active');
+                        if (section.id === target) {
+                            section.classList.add('active');
+                        }
+                    });
+                });
+            });
+
+            // Simple animation for gallery items
+            const galleryItems = document.querySelectorAll('.gallery-item');
+            galleryItems.forEach(item => {
+                item.addEventListener('mouseenter', function() {
+                    this.style.transform = 'scale(1.05)';
+                });
+                
+                item.addEventListener('mouseleave', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

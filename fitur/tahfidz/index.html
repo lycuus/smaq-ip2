@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program Tahfidz - SMAQ INSAN PRATAMA 2 | Pesantren Tahfidz Insan Pratama 2</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/images/LOGO IP.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>   
+            <div class="loader-square"></div>   
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+        </div>
+    </div>
+
+    <!-- Cursor Effect -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <div class="floating-element el-1"></div>
+        <div class="floating-element el-2"></div>
+        <div class="floating-element el-3"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav>
+            <div class="container">
+                <div class="nav-container">
+                    <!-- Logo -->
+                    <a href="/index.html" class="logo" aria-label="Home">
+                        <div class="logo-img">
+                            <img src="/images/LOGO IP.png" alt="Logo SMAQ Insan Pratama 2">
+                        </div>
+                        <div class="logo-text">
+                            <div class="logo-title">SMAQ INSAN PRATAMA 2</div>
+                            <div class="logo-subtitle">PONDOK PESANTREN TAHFIDZ UNGGULAN</div>
+                        </div>
+                    </a>
+
+                    <!-- Desktop Navigation -->
+                    <div class="nav-links">
+                        <a href="/index.html#beranda" class="nav-link" data-text="Beranda">Beranda</a>
+                        
+                        <!-- Dropdown Informasi -->
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" data-text="Informasi" aria-expanded="false" aria-haspopup="true">
+                                Informasi <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="dropdown-content">
+                                <a href="/index.html#berita">Berita Terkini</a>
+                                <a href="/prestasi/prestasi.html">Prestasi Santri</a>
+                                <a href="https://pesantren-insan-pratama.sch.id/ppdb-online-2">PPDB Online</a>
+                            </div>
+                        </div>
+
+                        <!-- Dropdown Program -->
+                        <div class="dropdown">
+                            <button class="nav-link dropdown-toggle" data-text="Program" aria-expanded="false" aria-haspopup="true">
+                                Program <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                            </button>
+                            <div class="dropdown-content">
+                                <a href="/fitur/tahfidz/index.html" class="active">Tahfidz Quran</a>
+                                <a href="/fitur/it/index.html">Teknologi</a>
+                                <a href="/fitur/eskul/index.html">Ekstrakurikuler</a>
+                            </div>
+                         </div>
+
+                        <a href="/index.html#fasilitas" class="nav-link" data-text="Fasilitas">Fasilitas</a>
+                        <a href="/index.html#galleri" class="nav-link" data-text="Galeri">Galeri</a> 
+                        <a href="/index.html#kontak" class="nav-link" data-text="Kontak">Kontak</a>
+                    </div>
+
+
+                    <!-- Mobile Menu Button -->
+                    <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <button class="mobile-close-btn" aria-label="Close menu">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="mobile-nav">
+                    <a href="../index.html#beranda" class="mobile-nav-link">Beranda</a>
+                    
+                    <div class="mobile-dropdown">
+                        <button class="mobile-dropdown-toggle">
+                            Informasi
+                            <span class="dropdown-arrow">▼</span>
+                        </button>
+                        <div class="mobile-dropdown-content">
+                            <a href="../index.html#berita">Berita Terkini</a>
+                            <a href="/prestasi/prestasi.html">Prestasi Santri</a>
+                            <a href="https://pesantren-insan-pratama.sch.id/ppdb-online-2">PPDB Online</a>
+                        </div>
+                    </div>
+
+                    <!--MOBILE PROGRAM DROP DOWN-->
+                    <div class="mobile-dropdown">
+                        <button class="mobile-dropdown-toggle">
+                            Program
+                            <span class="dropdown-arrow">▼</span>
+                        </button>
+                        <div class="mobile-dropdown-content">
+                                <a href="" class="active">Tahfidz Quran</a>
+                                <a href="">language</a>
+                                <a href="">Teknologi</a>
+                                <a href="">Ekstrakurikuler</a>
+                        </div>
+                    </div>
+                    
+                    <a href="../index.html#program" class="mobile-nav-link">Program</a>
+                    <a href="../index.html#fasilitas" class="mobile-nav-link">Fasilitas</a>
+                    <a href="../index.html#galeri" class="mobile-nav-link">Galeri</a>
+                    <a href="../index.html#kontak" class="mobile-nav-link">Kontak</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Tahfidz Hero Section -->
+    <section class="tahfidz-hero" id="tahfidz">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Program Tahfidz Al-Qur'an</h1>
+                <p class="hero-subtitle">Mencetak Generasi Qur'ani yang Hafal Al-Qur'an, Sukses Dunia dan Akhirat</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">Santri Aktif</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Guru Tahfidz</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Tahun Pengalaman</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tahfidz Content Section -->
+    <section class="tahfidz-content">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Metode Pembelajaran Tahfidz</h2>
+                <p class="section-subtitle">Kami menerapkan sistem pembelajaran tahfidz yang terstruktur dan efektif untuk memastikan keberhasilan setiap santri</p>
+            </div>
+
+            <div class="tahfidz-grid">
+                <!-- Card 1: Metode Menghafal -->
+                <div class="tahfidz-card">
+                    <div class="card-image">
+                        <img src="/images/tahfidz-method.jpg" alt="Metode Menghafal Al-Qur'an">
+                        <div class="card-overlay">
+                            <div class="card-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Metode Menghafal</h3>
+                        <p class="card-description">Sistem menghafal yang sistematis dengan pendampingan guru tahfidz yang berpengalaman dan bersanad.</p>
+                        <ul class="card-features">
+                            <li>Talaqqi (face-to-face) dengan guru</li>
+                            <li>Metode repetisi yang terstruktur</li>
+                            <li>Target harian yang terukur</li>
+                            <li>Pemantauan perkembangan berkala</li>
+                        </ul>
+                        <button class="card-button">Pelajari Lebih Lanjut</button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Program Muraja'ah -->
+                <div class="tahfidz-card">
+                    <div class="card-image">
+                        <img src="/images/tahfidz-review.jpg" alt="Program Muraja'ah Hafalan">
+                        <div class="card-overlay">
+                            <div class="card-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Program Muraja'ah</h3>
+                        <p class="card-description">Pengulangan hafalan secara berkala untuk menjaga kualitas dan kekuatan hafalan Al-Qur'an.</p>
+                        <ul class="card-features">
+                            <li>Muraja'ah harian dan mingguan</li>
+                            <li>Setoran hafalan kepada guru</li>
+                            <li>Evaluasi tajwid dan makhraj</li>
+                            <li>Program tahsin berkelanjutan</li>
+                        </ul>
+                        <button class="card-button">Pelajari Lebih Lanjut</button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Prestasi Tahfidz -->
+                <div class="tahfidz-card">
+                    <div class="card-image">
+                        <img src="/images/tahfidz-achievement.jpg" alt="Prestasi Santri Tahfidz">
+                        <div class="card-overlay">
+                            <div class="card-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Prestasi Tahfidz</h3>
+                        <p class="card-description">Pencapaian luar biasa santri dalam menghafal Al-Qur'an dan kompetisi tahfidz tingkat regional dan nasional.</p>
+                        <ul class="card-features">
+                            <li>Wisuda tahfidz setiap tahun</li>
+                            <li>Kompetisi internal dan eksternal</li>
+                            <li>Program tahfidz 30 juz</li>
+                            <li>Beasiswa untuk penghafal Qur'an</li>
+                        </ul>
+                        <button class="card-button">Pelajari Lebih Lanjut</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tahfidz Process Section -->
+    <section class="tahfidz-process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Proses Pembelajaran Tahfidz</h2>
+                <p class="section-subtitle">Langkah-langkah sistematis yang kami terapkan untuk memastikan keberhasilan menghafal Al-Qur'an</p>
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Tes Penempatan</h3>
+                    <p class="step-description">Evaluasi awal kemampuan baca Qur'an dan kesiapan mental untuk menentukan level pembelajaran yang tepat.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Pembelajaran Intensif</h3>
+                    <p class="step-description">Sesi menghafal harian dengan guru pembimbing yang berpengalaman dan metode yang teruji.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Muraja'ah secara mandiri</h3>
+                    <p class="step-description">Pengulangan hafalan secara berkala untuk menguatkan memori dan memperbaiki kesalahan.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3 class="step-title">Evaluasi & Wisuda</h3>
+                    <p class="step-description">Ujian akhir dan wisuda tahfidz sebagai bentuk apresiasi atas pencapaian santri.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-about">
+                        <div class="footer-logo">
+                            <img src="/images/LOGO IP.png" alt="LOGO SMAQIP" width="50px" height="50px">
+                        </div>
+                        <p class="footer-about-text">Pesantren Tahfidz Insan Pratama 2 adalah lembaga pendidikan yang mengintegrasikan kurikulum nasional dengan nilai-nilai Islam untuk mencetak generasi Qur'ani yang berakhlak mulia.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col footer-links">
+                        <h3 class="footer-title">Tautan Cepat</h3>
+                        <ul>
+                            <li><a href="/index.html#beranda">Beranda</a></li>
+                            <li><a href="/index.html#beranda">Profil Sekolah</a></li>
+                            <li><a href="/index.html#program">Program Unggulan</a></li>
+                            <li><a href="/index.html#fasilitas">Fasilitas</a></li>
+                            <li><a href="/index.html#galleri">Galeri</a></li>
+                            <li><a href="/index.html#berita">Berita</a></li>
+                            <li><a href="/index.html#kontak">Kontak</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col footer-contact">
+                        <h3 class="footer-title">Kontak Kami</h3>
+                        <ul>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Jl. Merpati Raya, Benda, Kec. Sukamulya, Kabupaten Tangerang, Banten 15610</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <span>(0282) 1234567</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>@pesantreninsanpratama</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>Senin - Jumat: 07.00 - 15.00</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer-col footer-newsletter">
+                        <h3 class="footer-title">Newsletter</h3>
+                        <p>Berlangganan newsletter kami untuk mendapatkan informasi terbaru tentang kegiatan sekolah.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Alamat Email Anda">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2025 SMAQ INSAN PRATAMA. All Rights Reserved.</p>
+                    <div class="footer-menu">
+                        <a href="#">Kebijakan Privasi</a>
+                        <a href="#">Syarat & Ketentuan</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+</body>
+</html>

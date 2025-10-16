@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,">
+    <title>SMAQ INSAN PRATAMA 2 | Pesantren Tahfidz Insan Pratama 2</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/images/LOGO IP.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>   
+            <div class="loader-square"></div>   
+            <div class="loader-square"></div>
+            <div class="loader-square"></div>
+        </div>
+    </div>
+
+    <!-- Cursor Effect -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <div class="floating-element el-1"></div>
+        <div class="floating-element el-2"></div>
+        <div class="floating-element el-3"></div>
+    </div>
+
+    <header>
+        <!-- Navigation -->
+        <nav>
+            <div class="container">
+                <div class="logo-wrapper">
+                    <a href="index.html" class="logo">
+                        <div class="logo-img">
+                            <img src="/images/LOGO IP.png" alt="Logo Sekolah" class="logo-img">
+                        </div>
+                        <div class="logo-text">
+                            <div class="logo-title">SMAQ INSAN PRATAMA 2</div>
+                            <div class="logo-subtitle">PONDOK PESANTREN TAHFIDZ UNGGULAN</div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="nav-links">
+                    <a href="index.html#beranda" class="nav-link active" data-text="Beranda" aria-current="page">Beranda</a>
+                    
+                    <!-- Dropdown Informasi/Berita -->
+                    <div class="dropdown">
+                        <a href="#" class="nav-link" data-text="Berita">Informasi<i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#berita">Berita</a>
+                            <a href="/prestasi/prestasi.html">Prestasi</a>
+                            <a href="https://pesantren-insan-pratama.sch.id/ppdb-online-2">PPDB</a>
+                        </div>
+                    </div>
+                    <div class="dropdown">
+                        <a href="index.html#program" class="nav-link" data-text="Program">Program<i class="fa-solid fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="/fitur/tahfidz/index.html">Tahfidz Quran</a>
+                            <a href="/fitur/it/index.html">Teknologi</a>
+                            <a href="">Ekstrakurikuler</a>
+                        </div>
+                    </div>
+                    <a href="#fasilitas" class="nav-link" data-text="Fasilitas">Fasilitas</a>
+                    <a href="#galleri" class="nav-link" data-text="Galeri">Galeri</a> 
+                    <a href="#kontak" class="nav-link" data-text="Kontak">Kontak</a>
+                </div>
+
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                <div class="hamburger">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </div>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (should be added) -->
+        <div id="mobile-menu" class="mobile-menu hidden">
+            <!-- Mobile menu content would go here -->
+        </div>
+    </nav>
+</header>
+
+    <!-- Hero Section -->
+<section class="hero" id="beranda">
+  <div class="hero-slider swiper">
+    <div class="swiper-wrapper">
+
+      <!-- Slide 1 -->
+      <div class="swiper-slide hero-slide" style="background-image: url('/images/backgroundip.jpeg')">
+        <div class="container">
+          <div class="hero-content">
+            <h1 class="hero-title" data-swiper-parallax="-300">Welcome To <span>Insan Pratama</span></h1>
+            <p class="hero-subtitle" data-swiper-parallax="-200">Explore Creativity And Innovation In Our Website</p>
+            <div class="hero-btns" data-swiper-parallax="-100">
+              <a href="https://pesantren-insan-pratama.sch.id/ppdb-online-2" class="btn btn-primary btn-lg">PPDB</a>
+              <a href="#fasilitas" class="btn btn-outline btn-lg">Fasiltias</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide hero-slide" style="background-image: url('/images/backgroundip.jpeg')">
+        <div class="container">
+          <div class="hero-content">
+            <h1 class="hero-title">Welcome To <span>Insan Pratama</span></h1>
+            <p class="hero-subtitle">Explore Creativity And Innovation In Our Website</p>
+            <div class="hero-btns">
+              <a href="#program" class="btn btn-primary btn-lg">Program</a>
+              <a href="/prestasi/prestasi.html" class="btn btn-outline btn-lg">Prestasi</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-overlay"></div>
+      </div>
+    </div>
+
+    <!-- Swiper Navigation -->
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  </div>
+</section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Tentang Kami</span>
+                <h2 class="section-title">Pesantren Tahfidz <span>Unggulan</span></h2>
+                <div class="section-divider">
+                    <div class="divider-line"></div>
+                    <div class="divider-icon"><i class="fas fa-mosque"></i></div>
+                    <div class="divider-line"></div>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="images/backgroundip.jpeg" alt="About SMAQ IP 2" class="main-img">
+                        <div class="experience-badge">
+                            <span class="exp-years">10+</span>
+                            <span class="exp-text">Tahun Pengalaman</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>SMAQ adalah pondok pesantren tahfidz terpadu yang berkomitmen untuk memberikan pendidikan berkualitas dengan mengintegrasikan kurikulum nasional dan nilai-nilai Islam. Kami hadir untuk mencetak generasi Qur'ani yang berakhlak mulia, cerdas, dan berprestasi.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-quran"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Tahfidz Qur'an</h3>
+                                <p>Program unggulan menghafal Al-Qur'an dengan metode yang menyenangkan</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Guru Berkompeten</h3>
+                                <p>Diajar oleh guru-guru profesional dan berpengalaman</p>
+                            </div>
+                        </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs-section" id="program">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Program Unggulan</span>
+                <h2 class="section-title">Apa yang Kami <span>Tawarkan</span></h2>
+                <div class="section-divider">
+                    <div class="divider-line"></div>
+                    <div class="divider-icon"><i class="fas fa-star"></i></div>
+                    <div class="divider-line"></div>
+                </div>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-quran"></i>
+                    </div>
+                    <h3 class="program-title">Tahfidz Qur'an</h3>
+                    <p class="program-desc">Program menghafal Al-Qur'an dengan metode yang efektif dan menyenangkan untuk siswa</p>
+                    <a href="/fitur/tahfidz/index.html" class="program-link">Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                    <div class="program-overlay"></div>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3 class="program-title">Bahasa Arab & Inggris</h3>
+                    <p class="program-desc">Pembelajaran bahasa asing untuk bekal komunikasi global dengan pendekatan Islami</p>
+                    <div class="program-overlay"></div>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="program-title">IT & Robotik</h3>
+                    <p class="program-desc">Pengenalan teknologi informasi dan robotika untuk mengembangkan logika siswa</p>
+                    <a href="/fitur/it/index.html" class="program-link">Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                    <div class="program-overlay"></div>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <h3 class="program-title">Ekstrakurikuler</h3>
+                    <p class="program-desc">Pengembangan fisik melalui olahraga dengan nilai-nilai Islam dan sportivitas</p>
+                    <a href="/fitur/eskul/index.html" class="program-link">Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                    <div class="program-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="227">0</div>
+                    <div class="stat-title">Siswa Aktif</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="22">0</div>
+                    <div class="stat-title">Guru & Staff</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="7">0</div>
+                    <div class="stat-title">Program Unggulan</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-title">Penghargaan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="facilities-section" id="fasilitas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Fasilitas Kami</span>
+                <h2 class="section-title">Lingkungan Belajar <span>Nyaman</span></h2>
+                <div class="section-divider">
+                    <div class="divider-line"></div>
+                    <div class="divider-icon"><i class="fas fa-school"></i></div>
+                    <div class="divider-line"></div>
+                </div>
+            </div>
+            <div class="facilities-slider swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide facility-slide">
+                        <div class="facility-card">
+                            <div class="facility-img">
+                                <img src="images/backgroundip.jpeg" alt="Perpustakaan">
+                                <div class="facility-overlay"></div>
+                            </div>
+                            <div class="facility-content">
+                                <h3 class="facility-title">Smart Class</h3>
+                                <p class="facility-desc">ruang kelas yang menyediakan teknologi digital seperti smart tv yang disertai dengan koneksi internet yang cepat untuk menciptakan lingkungan belajar yang lebih menarik dan atraktif</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide facility-slide">
+                        <div class="facility-card">
+                            <div class="facility-img">
+                                <img src="/images/backgroundip.jpeg" alt="Gedung Sekolah">
+                                <div class="facility-overlay"></div>
+                            </div>
+                            <div class="facility-content">
+                                <h3 class="facility-title">Gedung Sekolah</h3>
+                                <p class="facility-desc">tempat berlangsungnya kegiatan belajar mengajar yang nyaman dan sebagai sarana pengembangan kemampuan siswa</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide facility-slide">
+                        <div class="facility-card">
+                            <div class="facility-img">
+                                <img src="images/backgroundip.jpeg" alt="Masjid">
+                                <div class="facility-overlay"></div>
+                            </div>
+                            <div class="facility-content">
+                                <h3 class="facility-title">Lab Komputer</h3>
+                                <p class="facility-desc">ruangan yang menyediakan perangkat keras dan lunak komputer, serta peralatan pendukung lainnya untuk kegiatan belajar-mengajar di bidang teknologi informasi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+        <!-- News Section -->
+    <section class="news-section" id="berita">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Berita Terkini</span>
+                <h2 class="section-title">Update <span>Terbaru</span></h2>
+                <div class="section-divider">
+                    <div class="divider-line"></div>
+                    <div class="divider-icon"><i class="fas fa-newspaper"></i></div>
+                    <div class="divider-line"></div>
+                </div>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-img">
+                        <img src="images/backgroundip.jpeg" alt="Berita 1">
+                        <div class="news-date">
+                            <span class="date-day">15</span>
+                            <span class="date-month">Jun</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-category">Pengumuman</span>
+                        </div>
+                        <h3 class="news-title">Penerimaan Siswa Baru Tahun Ajaran 2023/2024</h3>
+                        <p class="news-excerpt">Pendaftaran siswa baru telah dibuka dengan kuota terbatas. Segera daftarkan putra-putri Anda untuk mendapatkan pendidikan terbaik.</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-img">
+                        <img src="/images/backgroundip.jpeg" alt="Berita 2">
+                        <div class="news-date">
+                            <span class="date-day">10</span>
+                            <span class="date-month">Jun</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-category">Kegiatan</span>
+                        </div>
+                        <h3 class="news-title">Pentas Seni Akhir Tahun 2023</h3>
+                        <p class="news-excerpt">Menampilkan berbagai kreativitas siswa dalam bidang seni dan budaya Islami yang akan dilaksanakan pada akhir bulan ini.</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-img">
+                        <img src="/images/backgroundip.jpeg" alt="Berita 3">
+                        <div class="news-date">
+                            <span class="date-day">05</span>
+                            <span class="date-month">Jun</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-category">Prestasi</span>
+                        </div>
+                        <h3 class="news-title">Siswa Insan Pratama 2 Juara Olimpiade Sains Nasional</h3>
+                        <p class="news-excerpt">Dua siswa SMAQ INSAN PRATAMA berhasil meraih medali emas dalam Olimpiade Sains Nasional tingkat provinsi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="galleri">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Galeri Kegiatan</span>
+                <h2 class="section-title">Momen <span>Terbaik</span> Kami</h2>
+                <div class="section-divider">
+                    <div class="divider-line"></div>
+                    <div class="divider-icon"><i class="fas fa-camera"></i></div>
+                    <div class="divider-line"></div>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/backgroundip.jpeg" alt="Kegiatan Siswa">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">Pembelajaran Outdoor</h3>
+                            <a href="images/backgroundip.jpeg" class="gallery-link" data-fancybox="gallery"><i class="fas fa-expand"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/backgroundip.jpeg" alt="Kegiatan Siswa">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">Pentas Seni Islami</h3>
+                            <a href="images/backgroundip.jpeg" class="gallery-link" data-fancybox="gallery"><i class="fas fa-expand"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/backgroundip.jpeg" alt="Kegiatan Siswa">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">Kegiatan Tahfidz</h3>
+                            <a href="/images/backgroundip.jpeg" class="gallery-link" data-fancybox="gallery"><i class="fas fa-expand"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="/images/backgroundip.jpeg" alt="Kegiatan Siswa">
+                    <div class="gallery-overlay">
+                        <div class="gallery-content">
+                            <h3 class="gallery-title">Olahraga Bersama</h3>
+                            <a href="/images/backgroundip.jpeg" class="gallery-link" data-fancybox="gallery"><i class="fas fa-expand"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="testimoni">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimonial</span>
+                <h2 class="section-title">Apa Kata Mereka <span>Tentang Kami</span></h2>
+                <div class="section-divider">
+                    <div class="divider-line"></div>
+                    <div class="divider-icon"><i class="fas fa-quote-right"></i></div>
+                    <div class="divider-line"></div>
+                </div>
+            </div>
+            <div class="testimonials-slider swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="testimonial-text">Saya sangat puas dengan pendidikan di SMAQ INSAN PRATAMA 2. Anak saya tidak hanya pandai secara akademik tetapi juga memiliki akhlak yang baik dan hafalan Qur'an yang terus bertambah.</p>
+                            <div class="testimonial-author">
+                                <div class="author-img">
+                                    <img src="images/orang.png" alt="Bapak Fulan">
+                                </div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Bapak Fulan</h4>
+                                    <span class="author-role">Orang Tua Siswa</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-quote">
+                                <i class="fas fa-quote-left"></i>
+                            </div>
+                            <p class="testimonial-text">Guru-guru di SMAQ sangat perhatian dan profesional. Mereka tidak hanya mengajar tetapi juga menjadi teladan bagi siswa dalam kehidupan sehari-hari.</p>
+                            <div class="testimonial-author">
+                                <div class="author-img">
+                                    <img src="images/orang.png" alt="Ibu Siti">
+                                </div>
+                                <div class="author-info">
+                                    <h4 class="author-name">Ibu Siti</h4>
+                                    <span class="author-role">Orang Tua Siswa</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="kontak">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Siap Bergabung Dengan Kami?</h2>
+                <p class="cta-text">Daftarkan putra-putri Anda sekarang dan dapatkan pendidikan terbaik yang mengintegrasikan ilmu dunia dan akhirat.</p>
+                <div class="cta-buttons">
+                    <a href="https://pesantren-insan-pratama.sch.id/ppdb-online-2/" class="btn btn-primary btn-lg">Daftar Sekarang</a>
+                    <a href="/prestasi/prestasi.html" class="btn btn-outline btn-lg">Prestasi</a>
+                </div>
+            </div>
+        </div>
+        <div class="cta-overlay"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-about">
+                        <div class="footer-logo">
+                            <img src="/images/LOGO IP.png" alt=LOGO SMAQIP">
+                        </div>
+                        <p class="footer-about-text">Pesantren Tahfidz Insan Pratama 2  adalah lembaga pendidikan yang mengintegrasikan kurikulum nasional dengan nilai-nilai Islam untuk mencetak generasi Qur'ani yang berakhlak mulia.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col footer-links">
+                        <h3 class="footer-title">Tautan Cepat</h3>
+                        <ul>
+                            <li><a href="index.html#beranda">Beranda</a></li>
+                            <li><a href="index.html#beranda">Profil Sekolah</a></li>
+                            <li><a href="index.html#program">Program Unggulan</a></li>
+                            <li><a href="index.html#fasilitas">Fasilitas</a></li>
+                            <li><a href="index.html#galleri">Galeri</a></li>
+                            <li><a href="index.html#berita">Berita</a></li>
+                            <li><a href="index.html#kontak">Kontak</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col footer-contact">
+                        <h3 class="footer-title">Kontak Kami</h3>
+                        <ul>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Jl. Merpati Raya, Benda, Kec. Sukamulya, Kabupaten Tangerang, Banten 15610</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <span>(0282) 1234567</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>@pesantreninsanpratama</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>Senin - Jumat: 07.00 - 15.00</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer-col footer-newsletter">
+                        <h3 class="footer-title">Newsletter</h3>
+                        <p>Berlangganan newsletter kami untuk mendapatkan informasi terbaru tentang kegiatan sekolah.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Alamat Email Anda">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2025 SMAQ INSAN PRATAMA. All Rights Reserved.</p>
+                    <div class="footer-menu">
+                        <a href="#">Kebijakan Privasi</a>
+                        <a href="#">Syarat & Ketentuan</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.11.4/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.0/dist/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
